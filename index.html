@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucky Case</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow circle-purple"></div>
+        <div class="glow circle-gold"></div>
+    </div>
+
+    <main class="container">
+        <h1 class="title">LUCKY <span>CASE</span></h1>
+        
+        <div class="roulette-container">
+            <div class="pointer"></div>
+            <div class="roulette-window">
+                <div class="roulette-tape" id="rouletteTape">
+                    </div>
+            </div>
+        </div>
+
+        <button class="btn" id="openCaseBtn">
+            <span>ОТКРЫТЬ КЕЙС</span>
+        </button>
+    </main>
+
+    <div class="modal" id="winModal">
+        <div class="modal-content glass">
+            <h2>Поздравляем!</h2>
+            <p>Вы выиграли:</p>
+            <div class="win-item" id="winItemName">Приз</div>
+            <button class="btn btn-small" id="openAgainBtn">ОТКРЫТЬ ЕЩЁ</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
